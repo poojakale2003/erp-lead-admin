@@ -24,7 +24,7 @@ const Login = () => {
   const fillDemoCredentials = (role) => {
     const credentials = {
       'platform': { email: 'admin@platform.com', password: 'admin123' },
-      'company': { email: 'admin@rsl.com', password: 'admin123' }
+      'company': { email: 'admin@platform.com', password: 'admin123' }
     };
 
     const creds = credentials[role];
